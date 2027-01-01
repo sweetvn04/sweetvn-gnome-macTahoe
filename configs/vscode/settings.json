@@ -1,0 +1,6 @@
+{
+    "git.openRepositoryInParentFolders": "never",
+    "window.titleBarStyle": "native",
+    "workbench.colorTheme": "Default Dark Modern",
+    "editor.fontFamily": "'JetBrainsMono Nerd Font', 'Adwaita Mono', monospace"
+}

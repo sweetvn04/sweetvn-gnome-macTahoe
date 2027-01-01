@@ -1,0 +1,16 @@
+inter-font
+ttf-jetbrains-mono-nerd
+sassc
+glib2
+libxml2
+ostree
+appstream-glib
+gnome-shell-extensions
+gnome-tweaks
+extension-manager
+nautilus
+gnome-console
+gnome-system-monitor
+fastfetch
+fish
+kitty
