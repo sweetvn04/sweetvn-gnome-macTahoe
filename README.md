@@ -14,8 +14,8 @@ Reproducible macOS Tahoe-style **Arch Linux + GNOME (Wayland)** desktop configur
 ## Fresh Install Usage
 
 ```bash
-git clone https://github.com/<your-username>/sweet-Gnome-MacTahoe.git
-cd sweet-Gnome-MacTahoe
+git clone https://github.com/sweetvn04/sweetvn-gnome-macTahoe.git
+cd sweetvn-gnome-macTahoe
 chmod +x setup.sh
 ./setup.sh
 ```
