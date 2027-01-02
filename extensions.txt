@@ -2,6 +2,7 @@ user-theme@gnome-shell-extensions.gcampax.github.com
 dash-to-dock@micxgx.gmail.com
 blur-my-shell@aunetx
 compiz-windows-effect@hermes83.github.com
+compiz-alike-magic-lamp-effect@hermes83.github.com
 nowplaying@epogonii.github.io
 clipboard-history@alexsaveau.dev
 appindicatorsupport@rgcjonas.gmail.com

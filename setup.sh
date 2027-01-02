@@ -145,6 +145,13 @@ if command -v firefox >/dev/null 2>&1 && ! pgrep -x firefox >/dev/null 2>&1; the
   fi
 fi
 
+log "Installing Search Light (sophiedkk fork for GNOME 51)"
+clone_or_pull "https://github.com/sophiedkk/search-light.git" "${SRC_DIR}/search-light"
+(
+  cd "${SRC_DIR}/search-light"
+  make install-zip
+)
+
 log "Installing missing GNOME extensions if gext is available"
 MISSING_EXTS=()
 while IFS= read -r uuid; do

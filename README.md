@@ -9,7 +9,7 @@ Reproducible macOS Tahoe-style **Arch Linux + GNOME (Wayland)** desktop configur
 - **Cursor:** `WhiteSur-cursors` (`30px`) with `~/.icons/default/index.theme` and Flatpak `--filesystem=~/.icons:ro` (avoids invisible `crosshair`/`pointer` SVGs).
 - **Fonts:** `Inter` (`10`/`11`) + `JetBrainsMono Nerd Font` (`11`).
 - **Apps:** GTK3/GTK4 dark settings, Flatpak GTK3 theme, Firefox theme, VS Code (`native` titlebar), Kitty (`mactahoe-dark.conf`), Fish + Fastfetch (`macos.jsonc`).
-- **macOS-style Keybindings:** `Super+E` (Nautilus), `Super+Enter` (GNOME Console `kgx`), `Super+,` (Settings), `Ctrl+Shift+Esc` (System Monitor), `Super+Space` (Search), `Super+Tab` (App Switcher), `Ctrl+Up` (Overview), `Shift+Super+3/4/5` (Screenshots).
+- **macOS-style Keybindings:** `Super+Space` (Search Light Spotlight), `Super+E` (Nautilus), `Super+Enter` (GNOME Console `kgx`), `Super+,` (Settings), `Ctrl+Shift+Esc` (System Monitor), `Super+Tab` (App Switcher), `Ctrl+Up` (Overview), `Shift+Super+3/4/5` (Screenshots).
 
 ## Fresh Install Usage
 
